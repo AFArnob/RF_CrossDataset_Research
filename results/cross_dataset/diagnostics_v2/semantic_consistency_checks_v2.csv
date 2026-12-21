@@ -1,0 +1,13 @@
+﻿check,CIC17_n,CIC17_pct_holding,CIC18_n,CIC18_pct_holding,abs_diff_pct_points
+Packet Length Mean == Average Packet Size,32000,11.22,39999,41.6,30.38
+Packet Length Mean == packet-count-weighted mean of directional means,32000,25.56,39999,42.47,16.91
+Bwd IAT Total <= Flow Duration,32000,99.22,39999,99.85,0.63
+Packet Length Variance == Packet Length Std^2,32000,99.38,39999,100.0,0.62
+Min Packet Length == Fwd Packet Length Min  [no backward packets],5821,100.0,9686,100.0,0.0
+"Min Packet Length == min(Fwd Min, Bwd Min)  [both directions present]",26179,100.0,30313,100.0,0.0
+"Max Packet Length == max(Fwd Max, Bwd Max)",32000,100.0,39999,100.0,0.0
+Bwd Packet Length Mean == TotLenBwd/TotBwd,26179,100.0,30313,100.0,0.0
+Fwd Packet Length Mean == TotLenFwd/TotFwd,32000,100.0,39999,100.0,0.0
+"Fwd IAT Total == Flow Duration  [no backward packets, >=2 fwd, duration>0]",5800,100.0,9545,100.0,0.0
+Fwd IAT Mean == Fwd IAT Total/(TotFwd-1)  [>=2 fwd],24169,100.0,27770,100.0,0.0
+Fwd IAT Min <= Mean <= Max  [>=2 fwd],24169,100.0,27770,100.0,0.0

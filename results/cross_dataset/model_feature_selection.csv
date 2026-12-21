@@ -1,0 +1,78 @@
+﻿feature,used_in_model
+Destination Port,True
+Flow Duration,True
+Total Fwd Packets,True
+Total Backward Packets,True
+Total Length of Fwd Packets,True
+Total Length of Bwd Packets,True
+Fwd Packet Length Max,True
+Fwd Packet Length Min,True
+Fwd Packet Length Mean,True
+Fwd Packet Length Std,True
+Bwd Packet Length Max,True
+Bwd Packet Length Min,True
+Bwd Packet Length Mean,True
+Bwd Packet Length Std,True
+Flow Bytes/s,True
+Flow Packets/s,True
+Flow IAT Mean,True
+Flow IAT Std,True
+Flow IAT Max,True
+Flow IAT Min,True
+Fwd IAT Total,True
+Fwd IAT Mean,True
+Fwd IAT Std,True
+Fwd IAT Max,True
+Fwd IAT Min,True
+Bwd IAT Total,True
+Bwd IAT Mean,True
+Bwd IAT Std,True
+Bwd IAT Max,True
+Bwd IAT Min,True
+Fwd PSH Flags,True
+Bwd PSH Flags,True
+Fwd URG Flags,True
+Bwd URG Flags,True
+Fwd Header Length,True
+Bwd Header Length,True
+Fwd Packets/s,True
+Bwd Packets/s,True
+Min Packet Length,True
+Max Packet Length,True
+Packet Length Mean,True
+Packet Length Std,True
+Packet Length Variance,True
+FIN Flag Count,True
+SYN Flag Count,True
+RST Flag Count,True
+PSH Flag Count,True
+ACK Flag Count,True
+URG Flag Count,True
+CWE Flag Count,True
+ECE Flag Count,True
+Down/Up Ratio,True
+Average Packet Size,True
+Avg Fwd Segment Size,True
+Avg Bwd Segment Size,True
+Fwd Avg Bytes/Bulk,True
+Fwd Avg Packets/Bulk,True
+Fwd Avg Bulk Rate,True
+Bwd Avg Bytes/Bulk,True
+Bwd Avg Packets/Bulk,True
+Bwd Avg Bulk Rate,True
+Subflow Fwd Packets,True
+Subflow Fwd Bytes,True
+Subflow Bwd Packets,True
+Subflow Bwd Bytes,True
+Init_Win_bytes_forward,True
+Init_Win_bytes_backward,True
+act_data_pkt_fwd,True
+min_seg_size_forward,True
+Active Mean,True
+Active Std,True
+Active Max,True
+Active Min,True
+Idle Mean,True
+Idle Std,True
+Idle Max,True
+Idle Min,True

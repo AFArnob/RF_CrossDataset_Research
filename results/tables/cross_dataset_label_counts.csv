@@ -1,0 +1,54 @@
+dataset,file,label,rows
+CIC-IDS2017,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDoS,128027
+CIC-IDS2017,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,97718
+CIC-IDS2017,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,127537
+CIC-IDS2017,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PortScan,158930
+CIC-IDS2017,Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,189067
+CIC-IDS2017,Friday-WorkingHours-Morning.pcap_ISCX.csv,Bot,1966
+CIC-IDS2017,Monday-WorkingHours.pcap_ISCX.csv,BENIGN,529918
+CIC-IDS2017,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,288566
+CIC-IDS2017,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Infiltration,36
+CIC-IDS2017,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,168186
+CIC-IDS2017,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack � Brute Force,1507
+CIC-IDS2017,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack � XSS,652
+CIC-IDS2017,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack � Sql Injection,21
+CIC-IDS2017,Tuesday-WorkingHours.pcap_ISCX.csv,BENIGN,432074
+CIC-IDS2017,Tuesday-WorkingHours.pcap_ISCX.csv,FTP-Patator,7938
+CIC-IDS2017,Tuesday-WorkingHours.pcap_ISCX.csv,SSH-Patator,5897
+CIC-IDS2017,Wednesday-workingHours.pcap_ISCX.csv,BENIGN,440031
+CIC-IDS2017,Wednesday-workingHours.pcap_ISCX.csv,DoS Hulk,231073
+CIC-IDS2017,Wednesday-workingHours.pcap_ISCX.csv,DoS slowloris,5796
+CIC-IDS2017,Wednesday-workingHours.pcap_ISCX.csv,DoS Slowhttptest,5499
+CIC-IDS2017,Wednesday-workingHours.pcap_ISCX.csv,DoS GoldenEye,10293
+CIC-IDS2017,Wednesday-workingHours.pcap_ISCX.csv,Heartbleed,11
+CSE-CIC-IDS2018,Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,Bot,286191
+CSE-CIC-IDS2018,Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,Benign,762384
+CSE-CIC-IDS2018,Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-SlowHTTPTest,139890
+CSE-CIC-IDS2018,Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-Hulk,461912
+CSE-CIC-IDS2018,Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,Benign,446772
+CSE-CIC-IDS2018,Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,Label,1
+CSE-CIC-IDS2018,Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,Benign,1048009
+CSE-CIC-IDS2018,Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -Web,362
+CSE-CIC-IDS2018,Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -XSS,151
+CSE-CIC-IDS2018,Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,SQL Injection,53
+CSE-CIC-IDS2018,Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,DDoS attacks-LOIC-HTTP,576191
+CSE-CIC-IDS2018,Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,Benign,7372557
+CSE-CIC-IDS2018,Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,Benign,238037
+CSE-CIC-IDS2018,Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,Label,25
+CSE-CIC-IDS2018,Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,Infilteration,93063
+CSE-CIC-IDS2018,Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,Benign,996077
+CSE-CIC-IDS2018,Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-GoldenEye,41508
+CSE-CIC-IDS2018,Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-Slowloris,10990
+CSE-CIC-IDS2018,Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,Benign,1048213
+CSE-CIC-IDS2018,Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -Web,249
+CSE-CIC-IDS2018,Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -XSS,79
+CSE-CIC-IDS2018,Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,SQL Injection,34
+CSE-CIC-IDS2018,Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,FTP-BruteForce,193360
+CSE-CIC-IDS2018,Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,Benign,667626
+CSE-CIC-IDS2018,Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,SSH-Bruteforce,187589
+CSE-CIC-IDS2018,Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,DDOS attack-HOIC,686012
+CSE-CIC-IDS2018,Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,Benign,360833
+CSE-CIC-IDS2018,Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,DDOS attack-LOIC-UDP,1730
+CSE-CIC-IDS2018,Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,Benign,544200
+CSE-CIC-IDS2018,Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,Label,33
+CSE-CIC-IDS2018,Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,Infilteration,68871

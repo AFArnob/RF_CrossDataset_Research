@@ -1,0 +1,106 @@
+ABLATION RUN: variant=E4 seed=43
+Plan hash matches the frozen pre-registration.
+Reusing cached CIC17 training sample: D:\RF_CrossDataset_Research\results\ablation_v1\train_samples\train_seed43.npz
+Features used: 56 of 77
+  Destination Port: dropped (E4): planned ablation group
+  Bwd PSH Flags: dropped (E1): constant in CIC17 training sample
+  Bwd URG Flags: dropped (E1): constant in CIC17 training sample
+  Packet Length Mean: dropped (E4): planned ablation group
+  Packet Length Std: dropped (E4): planned ablation group
+  Packet Length Variance: dropped (E4): planned ablation group
+  SYN Flag Count: dropped (E1): exact duplicate of earlier feature 'Fwd PSH Flags' in CIC17 training sample
+  CWE Flag Count: dropped (E1): exact duplicate of earlier feature 'Fwd URG Flags' in CIC17 training sample
+  ECE Flag Count: dropped (E1): exact duplicate of earlier feature 'RST Flag Count' in CIC17 training sample
+  Average Packet Size: dropped (E4): planned ablation group
+  Avg Fwd Segment Size: dropped (E1): exact duplicate of earlier feature 'Fwd Packet Length Mean' in CIC17 training sample
+  Avg Bwd Segment Size: dropped (E1): exact duplicate of earlier feature 'Bwd Packet Length Mean' in CIC17 training sample
+  Fwd Avg Bytes/Bulk: dropped (E1): constant in CIC17 training sample
+  Fwd Avg Packets/Bulk: dropped (E1): constant in CIC17 training sample
+  Fwd Avg Bulk Rate: dropped (E1): constant in CIC17 training sample
+  Bwd Avg Bytes/Bulk: dropped (E1): constant in CIC17 training sample
+  Bwd Avg Packets/Bulk: dropped (E1): constant in CIC17 training sample
+  Bwd Avg Bulk Rate: dropped (E1): constant in CIC17 training sample
+  Subflow Fwd Packets: dropped (E1): exact duplicate of earlier feature 'Total Fwd Packets' in CIC17 training sample
+  Subflow Fwd Bytes: dropped (E1): exact duplicate of earlier feature 'Total Length of Fwd Packets' in CIC17 training sample
+  Subflow Bwd Packets: dropped (E1): exact duplicate of earlier feature 'Total Backward Packets' in CIC17 training sample
+Trained 120 trees on 400,000 rows in 0.4 min
+  evaluated 250,000/16,232,943 rows (2%); elapsed 0.0 min; est. remaining 0.6 min
+  evaluated 500,000/16,232,943 rows (3%); elapsed 0.0 min; est. remaining 0.7 min
+  evaluated 750,000/16,232,943 rows (5%); elapsed 0.0 min; est. remaining 0.7 min
+  evaluated 1,000,000/16,232,943 rows (6%); elapsed 0.0 min; est. remaining 0.6 min
+  evaluated 1,250,000/16,232,943 rows (8%); elapsed 0.1 min; est. remaining 0.6 min
+  evaluated 1,500,000/16,232,943 rows (9%); elapsed 0.1 min; est. remaining 0.6 min
+  evaluated 1,750,000/16,232,943 rows (11%); elapsed 0.1 min; est. remaining 0.6 min
+  evaluated 2,000,000/16,232,943 rows (12%); elapsed 0.1 min; est. remaining 0.6 min
+  evaluated 2,250,000/16,232,943 rows (14%); elapsed 0.1 min; est. remaining 0.5 min
+  evaluated 2,500,000/16,232,943 rows (15%); elapsed 0.1 min; est. remaining 0.5 min
+  evaluated 2,750,000/16,232,943 rows (17%); elapsed 0.1 min; est. remaining 0.5 min
+  evaluated 3,000,000/16,232,943 rows (18%); elapsed 0.1 min; est. remaining 0.5 min
+  evaluated 3,250,000/16,232,943 rows (20%); elapsed 0.1 min; est. remaining 0.5 min
+  evaluated 3,500,000/16,232,943 rows (22%); elapsed 0.1 min; est. remaining 0.5 min
+  evaluated 3,750,000/16,232,943 rows (23%); elapsed 0.1 min; est. remaining 0.5 min
+  evaluated 4,000,000/16,232,943 rows (25%); elapsed 0.2 min; est. remaining 0.5 min
+  evaluated 4,250,000/16,232,943 rows (26%); elapsed 0.2 min; est. remaining 0.5 min
+  evaluated 4,500,000/16,232,943 rows (28%); elapsed 0.2 min; est. remaining 0.5 min
+  evaluated 4,750,000/16,232,943 rows (29%); elapsed 0.2 min; est. remaining 0.5 min
+  evaluated 5,000,000/16,232,943 rows (31%); elapsed 0.2 min; est. remaining 0.4 min
+  evaluated 5,250,000/16,232,943 rows (32%); elapsed 0.2 min; est. remaining 0.4 min
+  evaluated 5,500,000/16,232,943 rows (34%); elapsed 0.2 min; est. remaining 0.4 min
+  evaluated 5,750,000/16,232,943 rows (35%); elapsed 0.2 min; est. remaining 0.4 min
+  evaluated 6,000,000/16,232,943 rows (37%); elapsed 0.2 min; est. remaining 0.4 min
+  evaluated 6,250,000/16,232,943 rows (39%); elapsed 0.3 min; est. remaining 0.4 min
+  evaluated 6,500,000/16,232,943 rows (40%); elapsed 0.3 min; est. remaining 0.4 min
+  evaluated 6,750,000/16,232,943 rows (42%); elapsed 0.3 min; est. remaining 0.4 min
+  evaluated 7,000,000/16,232,943 rows (43%); elapsed 0.3 min; est. remaining 0.4 min
+  evaluated 7,250,000/16,232,943 rows (45%); elapsed 0.3 min; est. remaining 0.4 min
+  evaluated 7,500,000/16,232,943 rows (46%); elapsed 0.3 min; est. remaining 0.4 min
+  evaluated 7,750,000/16,232,943 rows (48%); elapsed 0.3 min; est. remaining 0.3 min
+  evaluated 8,000,000/16,232,943 rows (49%); elapsed 0.3 min; est. remaining 0.3 min
+  evaluated 8,250,000/16,232,943 rows (51%); elapsed 0.3 min; est. remaining 0.3 min
+  evaluated 8,500,000/16,232,943 rows (52%); elapsed 0.3 min; est. remaining 0.3 min
+  evaluated 8,750,000/16,232,943 rows (54%); elapsed 0.4 min; est. remaining 0.3 min
+  evaluated 9,000,000/16,232,943 rows (55%); elapsed 0.4 min; est. remaining 0.3 min
+  evaluated 9,250,000/16,232,943 rows (57%); elapsed 0.4 min; est. remaining 0.3 min
+  evaluated 9,500,000/16,232,943 rows (59%); elapsed 0.4 min; est. remaining 0.3 min
+  evaluated 9,750,000/16,232,943 rows (60%); elapsed 0.4 min; est. remaining 0.3 min
+  evaluated 10,000,000/16,232,943 rows (62%); elapsed 0.4 min; est. remaining 0.3 min
+  evaluated 10,250,000/16,232,943 rows (63%); elapsed 0.4 min; est. remaining 0.2 min
+  evaluated 10,500,000/16,232,943 rows (65%); elapsed 0.4 min; est. remaining 0.2 min
+  evaluated 10,750,000/16,232,943 rows (66%); elapsed 0.4 min; est. remaining 0.2 min
+  evaluated 11,000,000/16,232,943 rows (68%); elapsed 0.5 min; est. remaining 0.2 min
+  evaluated 11,250,000/16,232,943 rows (69%); elapsed 0.5 min; est. remaining 0.2 min
+  evaluated 11,500,000/16,232,943 rows (71%); elapsed 0.5 min; est. remaining 0.2 min
+  evaluated 11,750,000/16,232,943 rows (72%); elapsed 0.5 min; est. remaining 0.2 min
+  evaluated 12,000,000/16,232,943 rows (74%); elapsed 0.5 min; est. remaining 0.2 min
+  evaluated 12,250,000/16,232,943 rows (75%); elapsed 0.5 min; est. remaining 0.2 min
+  evaluated 12,500,000/16,232,943 rows (77%); elapsed 0.5 min; est. remaining 0.2 min
+  evaluated 12,750,000/16,232,943 rows (79%); elapsed 0.5 min; est. remaining 0.1 min
+  evaluated 13,000,000/16,232,943 rows (80%); elapsed 0.5 min; est. remaining 0.1 min
+  evaluated 13,250,000/16,232,943 rows (82%); elapsed 0.5 min; est. remaining 0.1 min
+  evaluated 13,500,000/16,232,943 rows (83%); elapsed 0.6 min; est. remaining 0.1 min
+  evaluated 13,750,000/16,232,943 rows (85%); elapsed 0.6 min; est. remaining 0.1 min
+  evaluated 14,000,000/16,232,943 rows (86%); elapsed 0.6 min; est. remaining 0.1 min
+  evaluated 14,250,000/16,232,943 rows (88%); elapsed 0.6 min; est. remaining 0.1 min
+  evaluated 14,500,000/16,232,943 rows (89%); elapsed 0.6 min; est. remaining 0.1 min
+  evaluated 14,750,000/16,232,943 rows (91%); elapsed 0.6 min; est. remaining 0.1 min
+  evaluated 15,000,000/16,232,943 rows (92%); elapsed 0.6 min; est. remaining 0.1 min
+  evaluated 15,250,000/16,232,943 rows (94%); elapsed 0.6 min; est. remaining 0.0 min
+  evaluated 15,500,000/16,232,943 rows (95%); elapsed 0.6 min; est. remaining 0.0 min
+  evaluated 15,750,000/16,232,943 rows (97%); elapsed 0.6 min; est. remaining 0.0 min
+  evaluated 16,000,000/16,232,943 rows (99%); elapsed 0.7 min; est. remaining 0.0 min
+  evaluated 16,232,943/16,232,943 rows (100%); elapsed 0.7 min; est. remaining 0.0 min
+
+RESULT (CIC18 external test, threshold 0.5)
+  rows_evaluated: 16,232,943
+  accuracy: 0.830180
+  macro_f1: 0.462590
+  mcc: 0.041926
+  balanced_accuracy: 0.503373
+  attack_precision: 0.428896
+  attack_recall: 0.009259
+  roc_auc: 0.809604
+  pr_auc_attack: 0.522104
+  confusion matrix [[TN, FP], [FN, TP]]: [[13450825, 33883], [2722789, 25446]]
+
+Saved: D:\RF_CrossDataset_Research\results\ablation_v1\runs\E4_seed43
+Total time: 1.3 min

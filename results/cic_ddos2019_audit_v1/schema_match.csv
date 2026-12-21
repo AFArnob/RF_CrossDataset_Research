@@ -1,0 +1,8 @@
+﻿file,model_features,found_with_cic17_names,found_with_cic18_names,missing_with_cic17_names
+LDAP.csv,77,77,27,
+MSSQL.csv,77,77,27,
+NetBIOS.csv,77,77,27,
+Portmap.csv,77,77,27,
+Syn.csv,77,77,27,
+UDP.csv,77,77,27,
+UDPLag.csv,77,77,27,

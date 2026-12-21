@@ -1,0 +1,9 @@
+﻿descriptor,CIC17,CIC18,CIC17_n,CIC18_n
+"median Fwd IAT Total / Flow Duration  [all flows, >=2 fwd]",0.9996304050918619,1.0,24148,27629
+median Fwd IAT Total / Flow Duration  [no bwd packets],1.0,1.0,5800,9545
+median ratio: Average Packet Size / (total bytes / total packets),1.125,1.0000000001842977,28783,23556
+median ratio: Packet Length Mean / (total bytes / total packets),0.9338027775840388,0.8888888886115445,28783,23556
+share where Average Packet Size < bytes/packets by >1% (%),0.0,0.0,28783,23556
+share where Average Packet Size > bytes/packets by >1% (%),59.100858145433065,31.932416369502466,28783,23556
+share where Packet Length Mean < bytes/packets by >1% (%),76.4791717333148,92.88503990490746,28783,23556
+share where Packet Length Mean > bytes/packets by >1% (%),6.284959872146753,4.8055697062319584,28783,23556

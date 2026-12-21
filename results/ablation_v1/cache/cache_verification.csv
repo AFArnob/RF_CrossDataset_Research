@@ -1,0 +1,71 @@
+﻿file,check,cache,frozen,pass
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,rows,1048575,1048575,True
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,benign_rows,762384,762384,True
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,attack_rows,286191,286191,True
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,skipped_rows,0,0,True
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,label_count[Benign],762384,762384,True
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,label_count[Bot],286191,286191,True
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,rows,1048574,1048574,True
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,benign_rows,446772,446772,True
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,attack_rows,601802,601802,True
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,skipped_rows,1,1,True
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Benign],446772,446772,True
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,label_count[DoS attacks-Hulk],461912,461912,True
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,label_count[DoS attacks-SlowHTTPTest],139890,139890,True
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,rows,1048575,1048575,True
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,benign_rows,1048009,1048009,True
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,attack_rows,566,566,True
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,skipped_rows,0,0,True
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Benign],1048009,1048009,True
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Brute Force -Web],362,362,True
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Brute Force -XSS],151,151,True
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,label_count[SQL Injection],53,53,True
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,rows,7948748,7948748,True
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,benign_rows,7372557,7372557,True
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,attack_rows,576191,576191,True
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,skipped_rows,0,0,True
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Benign],7372557,7372557,True
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,label_count[DDoS attacks-LOIC-HTTP],576191,576191,True
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,rows,331100,331100,True
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,benign_rows,238037,238037,True
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,attack_rows,93063,93063,True
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,skipped_rows,25,25,True
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,label_count[Benign],238037,238037,True
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,label_count[Infilteration],93063,93063,True
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,rows,1048575,1048575,True
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,benign_rows,996077,996077,True
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,attack_rows,52498,52498,True
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,skipped_rows,0,0,True
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Benign],996077,996077,True
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,label_count[DoS attacks-GoldenEye],41508,41508,True
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,label_count[DoS attacks-Slowloris],10990,10990,True
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,rows,1048575,1048575,True
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,benign_rows,1048213,1048213,True
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,attack_rows,362,362,True
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,skipped_rows,0,0,True
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Benign],1048213,1048213,True
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Brute Force -Web],249,249,True
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Brute Force -XSS],79,79,True
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,label_count[SQL Injection],34,34,True
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,rows,1048575,1048575,True
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,benign_rows,667626,667626,True
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,attack_rows,380949,380949,True
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,skipped_rows,0,0,True
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Benign],667626,667626,True
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,label_count[FTP-BruteForce],193360,193360,True
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,label_count[SSH-Bruteforce],187589,187589,True
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,rows,1048575,1048575,True
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,benign_rows,360833,360833,True
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,attack_rows,687742,687742,True
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,skipped_rows,0,0,True
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Benign],360833,360833,True
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,label_count[DDOS attack-HOIC],686012,686012,True
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,label_count[DDOS attack-LOIC-UDP],1730,1730,True
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,rows,613071,613071,True
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,benign_rows,544200,544200,True
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,attack_rows,68871,68871,True
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,skipped_rows,33,33,True
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Benign],544200,544200,True
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,label_count[Infilteration],68871,68871,True
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,confusion_matrix_tn_fp_fn_tp_with_frozen_model,"(237786, 251, 92945, 118)","(237786, 251, 92945, 118)",True
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,confusion_matrix_tn_fp_fn_tp_with_frozen_model,"(543665, 535, 68833, 38)","(543665, 535, 68833, 38)",True

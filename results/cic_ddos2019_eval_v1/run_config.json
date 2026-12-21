@@ -1,0 +1,60 @@
+{
+  "plan_file": "EXPERIMENT_PLAN_CIC19_v1.md",
+  "plan_sha256": "FD0A308F0DE04DD94923A6159C0863816BD20FC626D415CDA2B27403DE53668F",
+  "model_file": "D:\\RF_CrossDataset_Research\\results\\cross_dataset\\rf_cic17_cross_dataset_model.joblib",
+  "model_sha256": "129022F05735663C31BEA17F655F135A57C1EED3BFCC012282286E6F8F8BB570",
+  "status_class": "confirmatory external check (pre-registered); secondary to the CIC17->CIC18 study",
+  "data_dir": "D:\\RF_CrossDataset_Research\\data for research\\CIC-DDoS2019\\03-11",
+  "files": [
+    "LDAP.csv",
+    "MSSQL.csv",
+    "NetBIOS.csv",
+    "Portmap.csv",
+    "Syn.csv",
+    "UDP.csv",
+    "UDPLag.csv"
+  ],
+  "label_names": [
+    "NetBIOS",
+    "BENIGN",
+    "LDAP",
+    "MSSQL",
+    "Portmap",
+    "Syn",
+    "UDP",
+    "UDPLag"
+  ],
+  "n_features": 77,
+  "decision_rule": "argmax of predicted probabilities (threshold 0.5)",
+  "hypotheses": {
+    "H1_benign_recall_ge_0.99": {
+      "value": 0.9992275958922145,
+      "supported": true
+    },
+    "H2_labels_auc_ge_0.90_and_recall_le_0.10": {
+      "count": 3,
+      "of": 7,
+      "supported": false
+    },
+    "H3_pooled_attack_recall_lt_0.50": {
+      "value": 6.598527838893496e-05,
+      "supported": true
+    }
+  },
+  "definition_descriptor": {
+    "median_AveragePacketSize_over_bytes_per_packet": 1.5,
+    "rows_used": 20353204,
+    "reference_cic17": 1.125,
+    "reference_cic18": 1.0,
+    "note": "label-free, no model; references from early-row samples in the semantic audit"
+  },
+  "row_counts_match_audit": true,
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1"
+  },
+  "elapsed_minutes": 5.5,
+  "finished": "2026-10-25 18:39:56"
+}

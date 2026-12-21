@@ -1,0 +1,2 @@
+experiment,test_files,train_rows_before_filtering,train_rows_removed,train_rows_retained,test_rows,features_retained,macro_f1,mcc
+CIC_IDS2017_overlap_controlled,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv;Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,2318531,62928,2255603,512212,77,0.3868095461194453,0.1776981961079977

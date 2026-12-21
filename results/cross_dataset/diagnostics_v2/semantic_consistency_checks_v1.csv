@@ -1,0 +1,25 @@
+﻿check,CIC17_n,CIC17_pct_holding,CIC18_n,CIC18_pct_holding,abs_diff_pct_points
+Average Packet Size == (TotLenFwd+TotLenBwd)/(TotFwd+TotBwd),32000,46.84,39999,81.19,34.35
+Packet Length Mean == (TotLenFwd+TotLenBwd)/(TotFwd+TotBwd),32000,25.56,39999,42.47,16.91
+Active Mean == Active Max == Active Min,32000,91.85,39999,95.52,3.67
+Idle Mean == Idle Max == Idle Min,32000,92.48,39999,95.55,3.07
+Fwd IAT Total <= Flow Duration,32000,97.63,39999,99.29,1.66
+Bwd Packets/s == TotBwd/(Duration/1e6),32000,99.92,39999,99.64,0.28
+Fwd Packets/s == TotFwd/(Duration/1e6),32000,99.92,39999,99.64,0.28
+Flow IAT Max <= Flow Duration,32000,99.65,39999,99.89,0.24
+Flow Packets/s == (TotFwd+TotBwd)/(Duration/1e6),31976,99.99,39855,100.0,0.01
+Flow Bytes/s == (TotLenFwd+TotLenBwd)/(Duration/1e6),31976,99.99,39855,100.0,0.01
+Subflow Fwd Packets == Total Fwd Packets,32000,100.0,39999,100.0,0.0
+Flow IAT Mean == Duration/(TotFwd+TotBwd-1),32000,100.0,39999,100.0,0.0
+Subflow Fwd Bytes == Total Length of Fwd Packets,32000,100.0,39999,100.0,0.0
+Subflow Bwd Packets == Total Backward Packets,32000,100.0,39999,100.0,0.0
+Avg Bwd Segment Size == Bwd Packet Length Mean,32000,100.0,39999,100.0,0.0
+Avg Fwd Segment Size == Fwd Packet Length Mean,32000,100.0,39999,100.0,0.0
+Down/Up Ratio == floor(TotBwd/TotFwd),32000,100.0,39999,100.0,0.0
+Subflow Bwd Bytes == Total Length of Bwd Packets,32000,100.0,39999,100.0,0.0
+Flow IAT Min <= Mean <= Max,32000,100.0,39999,100.0,0.0
+Fwd Packet Length Min <= Mean <= Max,32000,100.0,39999,100.0,0.0
+RST Flag Count == ECE Flag Count,32000,100.0,39999,100.0,0.0
+Min Packet Length <= Packet Length Mean <= Max Packet Length,32000,100.0,39999,100.0,0.0
+Fwd URG Flags == CWE Flag Count,32000,100.0,39999,100.0,0.0
+Fwd PSH Flags == SYN Flag Count,32000,100.0,39999,100.0,0.0

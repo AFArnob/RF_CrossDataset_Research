@@ -1,0 +1,44 @@
+{
+  "task": "binary classification: BENIGN vs ATTACK",
+  "training_dataset": "CIC-IDS2017 only",
+  "external_test_dataset": "CSE-CIC-IDS2018 only; no tuning on test data",
+  "training_files": [
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "Monday-WorkingHours.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "test_files": [
+    "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+    "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+    "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv"
+  ],
+  "feature_count_before_all_missing_drop": 77,
+  "feature_count_used": 77,
+  "dropped_all_missing_features": [],
+  "chunk_rows": 100000,
+  "max_train_rows_per_class": 200000,
+  "random_seed": 42,
+  "random_forest": {
+    "n_estimators": 120,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "class_weight": "balanced_subsample",
+    "n_jobs": -1
+  },
+  "training_sample_size": 400000,
+  "evaluated_test_rows": 16232943,
+  "caveat": "Cross-dataset benchmark transfer; dataset/source differences may affect results. Feature-name matching alone does not prove perfect semantic equivalence.",
+  "note": "Finalized from existing evaluation CSVs after the main script completed all test files."
+}

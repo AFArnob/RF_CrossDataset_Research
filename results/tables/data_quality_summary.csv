@@ -1,0 +1,9 @@
+file,rows,columns,missing_cells,duplicate_rows
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,79,4,2633
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,79,15,72353
+Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,79,28,6888
+Monday-WorkingHours.pcap_ISCX.csv,529918,79,64,26935
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,79,18,35630
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,170366,79,20,6066
+Tuesday-WorkingHours.pcap_ISCX.csv,445909,79,201,24065
+Wednesday-workingHours.pcap_ISCX.csv,692703,79,1008,81909

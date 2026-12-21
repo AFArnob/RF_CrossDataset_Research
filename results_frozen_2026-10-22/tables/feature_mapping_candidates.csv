@@ -1,0 +1,78 @@
+cic17_feature,candidate_cic18_names,found_in_any_cic18_file,found_in_all_10_cic18_files,matched_cic18_names
+Destination Port,Destination Port | Dst Port,True,True,Dst Port
+Flow Duration,Flow Duration,True,True,Flow Duration
+Total Fwd Packets,Total Fwd Packets | Tot Fwd Pkts,True,True,Tot Fwd Pkts
+Total Backward Packets,Total Backward Packets | Tot Bwd Pkts | Total Bwd Packets,True,True,Tot Bwd Pkts
+Total Length of Fwd Packets,Total Length of Fwd Packets | TotLen Fwd Pkts,True,True,TotLen Fwd Pkts
+Total Length of Bwd Packets,Total Length of Bwd Packets | TotLen Bwd Pkts,True,True,TotLen Bwd Pkts
+Fwd Packet Length Max,Fwd Packet Length Max | Fwd Pkt Len Max,True,True,Fwd Pkt Len Max
+Fwd Packet Length Min,Fwd Packet Length Min | Fwd Pkt Len Min,True,True,Fwd Pkt Len Min
+Fwd Packet Length Mean,Fwd Packet Length Mean | Fwd Pkt Len Mean,True,True,Fwd Pkt Len Mean
+Fwd Packet Length Std,Fwd Packet Length Std | Fwd Pkt Len Std,True,True,Fwd Pkt Len Std
+Bwd Packet Length Max,Bwd Packet Length Max | Bwd Pkt Len Max,True,True,Bwd Pkt Len Max
+Bwd Packet Length Min,Bwd Packet Length Min | Bwd Pkt Len Min,True,True,Bwd Pkt Len Min
+Bwd Packet Length Mean,Bwd Packet Length Mean | Bwd Pkt Len Mean,True,True,Bwd Pkt Len Mean
+Bwd Packet Length Std,Bwd Packet Length Std | Bwd Pkt Len Std,True,True,Bwd Pkt Len Std
+Flow Bytes/s,Flow Bytes/s | Flow Byts/s,True,True,Flow Byts/s
+Flow Packets/s,Flow Packets/s | Flow Pkts/s,True,True,Flow Pkts/s
+Flow IAT Mean,Flow IAT Mean,True,True,Flow IAT Mean
+Flow IAT Std,Flow IAT Std,True,True,Flow IAT Std
+Flow IAT Max,Flow IAT Max,True,True,Flow IAT Max
+Flow IAT Min,Flow IAT Min,True,True,Flow IAT Min
+Fwd IAT Total,Fwd IAT Total | Fwd IAT Tot,True,True,Fwd IAT Tot
+Fwd IAT Mean,Fwd IAT Mean,True,True,Fwd IAT Mean
+Fwd IAT Std,Fwd IAT Std,True,True,Fwd IAT Std
+Fwd IAT Max,Fwd IAT Max,True,True,Fwd IAT Max
+Fwd IAT Min,Fwd IAT Min,True,True,Fwd IAT Min
+Bwd IAT Total,Bwd IAT Total | Bwd IAT Tot,True,True,Bwd IAT Tot
+Bwd IAT Mean,Bwd IAT Mean,True,True,Bwd IAT Mean
+Bwd IAT Std,Bwd IAT Std,True,True,Bwd IAT Std
+Bwd IAT Max,Bwd IAT Max,True,True,Bwd IAT Max
+Bwd IAT Min,Bwd IAT Min,True,True,Bwd IAT Min
+Fwd PSH Flags,Fwd PSH Flags,True,True,Fwd PSH Flags
+Bwd PSH Flags,Bwd PSH Flags,True,True,Bwd PSH Flags
+Fwd URG Flags,Fwd URG Flags,True,True,Fwd URG Flags
+Bwd URG Flags,Bwd URG Flags,True,True,Bwd URG Flags
+Fwd Header Length,Fwd Header Length | Fwd Header Len,True,True,Fwd Header Len
+Bwd Header Length,Bwd Header Length | Bwd Header Len,True,True,Bwd Header Len
+Fwd Packets/s,Fwd Packets/s | Fwd Pkts/s,True,True,Fwd Pkts/s
+Bwd Packets/s,Bwd Packets/s | Bwd Pkts/s,True,True,Bwd Pkts/s
+Min Packet Length,Min Packet Length | Pkt Len Min,True,True,Pkt Len Min
+Max Packet Length,Max Packet Length | Pkt Len Max,True,True,Pkt Len Max
+Packet Length Mean,Packet Length Mean | Pkt Len Mean,True,True,Pkt Len Mean
+Packet Length Std,Packet Length Std | Pkt Len Std,True,True,Pkt Len Std
+Packet Length Variance,Packet Length Variance | Pkt Len Var,True,True,Pkt Len Var
+FIN Flag Count,FIN Flag Count | FIN Flag Cnt,True,True,FIN Flag Cnt
+SYN Flag Count,SYN Flag Count | SYN Flag Cnt,True,True,SYN Flag Cnt
+RST Flag Count,RST Flag Count | RST Flag Cnt,True,True,RST Flag Cnt
+PSH Flag Count,PSH Flag Count | PSH Flag Cnt,True,True,PSH Flag Cnt
+ACK Flag Count,ACK Flag Count | ACK Flag Cnt,True,True,ACK Flag Cnt
+URG Flag Count,URG Flag Count | URG Flag Cnt,True,True,URG Flag Cnt
+CWE Flag Count,CWE Flag Count | CWE Flag Cnt,True,True,CWE Flag Count
+ECE Flag Count,ECE Flag Count | ECE Flag Cnt,True,True,ECE Flag Cnt
+Down/Up Ratio,Down/Up Ratio,True,True,Down/Up Ratio
+Average Packet Size,Average Packet Size | Pkt Size Avg,True,True,Pkt Size Avg
+Avg Fwd Segment Size,Avg Fwd Segment Size | Fwd Seg Size Avg,True,True,Fwd Seg Size Avg
+Avg Bwd Segment Size,Avg Bwd Segment Size | Bwd Seg Size Avg,True,True,Bwd Seg Size Avg
+Fwd Avg Bytes/Bulk,Fwd Avg Bytes/Bulk | Fwd Byts/b Avg,True,True,Fwd Byts/b Avg
+Fwd Avg Packets/Bulk,Fwd Avg Packets/Bulk | Fwd Pkts/b Avg,True,True,Fwd Pkts/b Avg
+Fwd Avg Bulk Rate,Fwd Avg Bulk Rate | Fwd Blk Rate Avg,True,True,Fwd Blk Rate Avg
+Bwd Avg Bytes/Bulk,Bwd Avg Bytes/Bulk | Bwd Byts/b Avg,True,True,Bwd Byts/b Avg
+Bwd Avg Packets/Bulk,Bwd Avg Packets/Bulk | Bwd Pkts/b Avg,True,True,Bwd Pkts/b Avg
+Bwd Avg Bulk Rate,Bwd Avg Bulk Rate | Bwd Blk Rate Avg,True,True,Bwd Blk Rate Avg
+Subflow Fwd Packets,Subflow Fwd Packets | Subflow Fwd Pkts,True,True,Subflow Fwd Pkts
+Subflow Fwd Bytes,Subflow Fwd Bytes | Subflow Fwd Byts,True,True,Subflow Fwd Byts
+Subflow Bwd Packets,Subflow Bwd Packets | Subflow Bwd Pkts,True,True,Subflow Bwd Pkts
+Subflow Bwd Bytes,Subflow Bwd Bytes | Subflow Bwd Byts,True,True,Subflow Bwd Byts
+Init_Win_bytes_forward,Init_Win_bytes_forward | Init Fwd Win Byts,True,True,Init Fwd Win Byts
+Init_Win_bytes_backward,Init_Win_bytes_backward | Init Bwd Win Byts,True,True,Init Bwd Win Byts
+act_data_pkt_fwd,act_data_pkt_fwd | Fwd Act Data Pkts,True,True,Fwd Act Data Pkts
+min_seg_size_forward,min_seg_size_forward | Fwd Seg Size Min,True,True,Fwd Seg Size Min
+Active Mean,Active Mean,True,True,Active Mean
+Active Std,Active Std,True,True,Active Std
+Active Max,Active Max,True,True,Active Max
+Active Min,Active Min,True,True,Active Min
+Idle Mean,Idle Mean,True,True,Idle Mean
+Idle Std,Idle Std,True,True,Idle Std
+Idle Max,Idle Max,True,True,Idle Max
+Idle Min,Idle Min,True,True,Idle Min

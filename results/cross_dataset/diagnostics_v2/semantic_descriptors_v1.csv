@@ -1,0 +1,14 @@
+﻿descriptor,CIC17,CIC18
+median Bwd Header Length / Total Backward Packets (bytes per bwd packet),23.0,21.0
+median Flow Duration,57979.5,12765.0
+median Fwd Header Length / Total Fwd Packets (bytes per fwd packet),24.0,21.5
+number of distinct min_seg_size_forward values,13.0,8.0
+share of Flow Bytes/s missing/inf (%),0.075,0.36250000000000004
+share of Flow Duration < 0 (%),0.00625,0.0
+share of Flow Duration == 0 (%),0.075,0.36000900022500565
+share of Flow Packets/s missing/inf (%),0.075,0.36250000000000004
+share of Init_Win_bytes_backward == -1 (%),46.73125,39.4284857121428
+share of Init_Win_bytes_backward == 0 (%),11.328125,18.525463136578416
+share of Init_Win_bytes_forward == -1 (%),29.028125,16.872921823045576
+share of Init_Win_bytes_forward == 0 (%),2.5343750000000003,0.2850071251781295
+share of min_seg_size_forward == 20 (%),50.878125,57.63394084852121

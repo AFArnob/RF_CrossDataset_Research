@@ -1,0 +1,135 @@
+feature,in_all_CIC2017_files,in_all_CSE2018_files,in_any_CIC2017_file,in_any_CSE2018_file,exact_name_match_in_all_files
+ACK Flag Cnt,False,True,False,True,False
+ACK Flag Count,True,False,True,False,False
+Active Max,True,True,True,True,True
+Active Mean,True,True,True,True,True
+Active Min,True,True,True,True,True
+Active Std,True,True,True,True,True
+Average Packet Size,True,False,True,False,False
+Avg Bwd Segment Size,True,False,True,False,False
+Avg Fwd Segment Size,True,False,True,False,False
+Bwd Avg Bulk Rate,True,False,True,False,False
+Bwd Avg Bytes/Bulk,True,False,True,False,False
+Bwd Avg Packets/Bulk,True,False,True,False,False
+Bwd Blk Rate Avg,False,True,False,True,False
+Bwd Byts/b Avg,False,True,False,True,False
+Bwd Header Len,False,True,False,True,False
+Bwd Header Length,True,False,True,False,False
+Bwd IAT Max,True,True,True,True,True
+Bwd IAT Mean,True,True,True,True,True
+Bwd IAT Min,True,True,True,True,True
+Bwd IAT Std,True,True,True,True,True
+Bwd IAT Tot,False,True,False,True,False
+Bwd IAT Total,True,False,True,False,False
+Bwd PSH Flags,True,True,True,True,True
+Bwd Packet Length Max,True,False,True,False,False
+Bwd Packet Length Mean,True,False,True,False,False
+Bwd Packet Length Min,True,False,True,False,False
+Bwd Packet Length Std,True,False,True,False,False
+Bwd Packets/s,True,False,True,False,False
+Bwd Pkt Len Max,False,True,False,True,False
+Bwd Pkt Len Mean,False,True,False,True,False
+Bwd Pkt Len Min,False,True,False,True,False
+Bwd Pkt Len Std,False,True,False,True,False
+Bwd Pkts/b Avg,False,True,False,True,False
+Bwd Pkts/s,False,True,False,True,False
+Bwd Seg Size Avg,False,True,False,True,False
+Bwd URG Flags,True,True,True,True,True
+CWE Flag Count,True,True,True,True,True
+Destination Port,True,False,True,False,False
+Down/Up Ratio,True,True,True,True,True
+Dst IP,False,False,False,True,False
+Dst Port,False,True,False,True,False
+ECE Flag Cnt,False,True,False,True,False
+ECE Flag Count,True,False,True,False,False
+FIN Flag Cnt,False,True,False,True,False
+FIN Flag Count,True,False,True,False,False
+Flow Bytes/s,True,False,True,False,False
+Flow Byts/s,False,True,False,True,False
+Flow Duration,True,True,True,True,True
+Flow IAT Max,True,True,True,True,True
+Flow IAT Mean,True,True,True,True,True
+Flow IAT Min,True,True,True,True,True
+Flow IAT Std,True,True,True,True,True
+Flow ID,False,False,False,True,False
+Flow Packets/s,True,False,True,False,False
+Flow Pkts/s,False,True,False,True,False
+Fwd Act Data Pkts,False,True,False,True,False
+Fwd Avg Bulk Rate,True,False,True,False,False
+Fwd Avg Bytes/Bulk,True,False,True,False,False
+Fwd Avg Packets/Bulk,True,False,True,False,False
+Fwd Blk Rate Avg,False,True,False,True,False
+Fwd Byts/b Avg,False,True,False,True,False
+Fwd Header Len,False,True,False,True,False
+Fwd Header Length,True,False,True,False,False
+Fwd Header Length.1,True,False,True,False,False
+Fwd IAT Max,True,True,True,True,True
+Fwd IAT Mean,True,True,True,True,True
+Fwd IAT Min,True,True,True,True,True
+Fwd IAT Std,True,True,True,True,True
+Fwd IAT Tot,False,True,False,True,False
+Fwd IAT Total,True,False,True,False,False
+Fwd PSH Flags,True,True,True,True,True
+Fwd Packet Length Max,True,False,True,False,False
+Fwd Packet Length Mean,True,False,True,False,False
+Fwd Packet Length Min,True,False,True,False,False
+Fwd Packet Length Std,True,False,True,False,False
+Fwd Packets/s,True,False,True,False,False
+Fwd Pkt Len Max,False,True,False,True,False
+Fwd Pkt Len Mean,False,True,False,True,False
+Fwd Pkt Len Min,False,True,False,True,False
+Fwd Pkt Len Std,False,True,False,True,False
+Fwd Pkts/b Avg,False,True,False,True,False
+Fwd Pkts/s,False,True,False,True,False
+Fwd Seg Size Avg,False,True,False,True,False
+Fwd Seg Size Min,False,True,False,True,False
+Fwd URG Flags,True,True,True,True,True
+Idle Max,True,True,True,True,True
+Idle Mean,True,True,True,True,True
+Idle Min,True,True,True,True,True
+Idle Std,True,True,True,True,True
+Init Bwd Win Byts,False,True,False,True,False
+Init Fwd Win Byts,False,True,False,True,False
+Init_Win_bytes_backward,True,False,True,False,False
+Init_Win_bytes_forward,True,False,True,False,False
+Max Packet Length,True,False,True,False,False
+Min Packet Length,True,False,True,False,False
+PSH Flag Cnt,False,True,False,True,False
+PSH Flag Count,True,False,True,False,False
+Packet Length Mean,True,False,True,False,False
+Packet Length Std,True,False,True,False,False
+Packet Length Variance,True,False,True,False,False
+Pkt Len Max,False,True,False,True,False
+Pkt Len Mean,False,True,False,True,False
+Pkt Len Min,False,True,False,True,False
+Pkt Len Std,False,True,False,True,False
+Pkt Len Var,False,True,False,True,False
+Pkt Size Avg,False,True,False,True,False
+Protocol,False,True,False,True,False
+RST Flag Cnt,False,True,False,True,False
+RST Flag Count,True,False,True,False,False
+SYN Flag Cnt,False,True,False,True,False
+SYN Flag Count,True,False,True,False,False
+Src IP,False,False,False,True,False
+Src Port,False,False,False,True,False
+Subflow Bwd Bytes,True,False,True,False,False
+Subflow Bwd Byts,False,True,False,True,False
+Subflow Bwd Packets,True,False,True,False,False
+Subflow Bwd Pkts,False,True,False,True,False
+Subflow Fwd Bytes,True,False,True,False,False
+Subflow Fwd Byts,False,True,False,True,False
+Subflow Fwd Packets,True,False,True,False,False
+Subflow Fwd Pkts,False,True,False,True,False
+Timestamp,False,True,False,True,False
+Tot Bwd Pkts,False,True,False,True,False
+Tot Fwd Pkts,False,True,False,True,False
+TotLen Bwd Pkts,False,True,False,True,False
+TotLen Fwd Pkts,False,True,False,True,False
+Total Backward Packets,True,False,True,False,False
+Total Fwd Packets,True,False,True,False,False
+Total Length of Bwd Packets,True,False,True,False,False
+Total Length of Fwd Packets,True,False,True,False,False
+URG Flag Cnt,False,True,False,True,False
+URG Flag Count,True,False,True,False,False
+act_data_pkt_fwd,True,False,True,False,False
+min_seg_size_forward,True,False,True,False,False

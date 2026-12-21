@@ -1,0 +1,2 @@
+experiment,rows_total,features,train_rows,test_rows,macro_f1,mcc
+CIC-IDS2017_random_stratified_baseline,2830743,77,2264594,566149,0.998285973735128,0.99657194902518

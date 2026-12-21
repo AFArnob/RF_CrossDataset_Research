@@ -1,0 +1,73 @@
+{
+  "created": "2026-10-26 20:25:59",
+  "elapsed_min": 1.28,
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "original_sampler_code": "D:\\RF_CrossDataset_Research\\src\\src\\cross_dataset_evaluation.py",
+  "original_sampler_sha256": "42502C0DCD7321911BB3F5671A5D82FC04B41B6D9C955DC4B88499F508D12967",
+  "cic17_files": [
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "Monday-WorkingHours.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "cached_samples_sha256": {
+    "42": "2C3D1DC35C707ADA1E40E827E64F51190A8384D0960866510049455D1792D029",
+    "43": "9CA34D66A6A2F10C961AB8757ACA05BE938B1A6ED610F25907502FC69E6C8DA6",
+    "44": "450FBB4C492ECF151ED7FEAADA97A33B6AD378DDECFB5B86DBFD440CD24DA0BA"
+  },
+  "checks": [
+    {
+      "seed": 42,
+      "check": "feature matrix identical",
+      "passed": true
+    },
+    {
+      "seed": 42,
+      "check": "binary labels identical",
+      "passed": true
+    },
+    {
+      "seed": 42,
+      "check": "rows seen per class identical",
+      "passed": true
+    },
+    {
+      "seed": 43,
+      "check": "feature matrix identical",
+      "passed": true
+    },
+    {
+      "seed": 43,
+      "check": "binary labels identical",
+      "passed": true
+    },
+    {
+      "seed": 43,
+      "check": "rows seen per class identical",
+      "passed": true
+    },
+    {
+      "seed": 44,
+      "check": "feature matrix identical",
+      "passed": true
+    },
+    {
+      "seed": 44,
+      "check": "binary labels identical",
+      "passed": true
+    },
+    {
+      "seed": 44,
+      "check": "rows seen per class identical",
+      "passed": true
+    }
+  ],
+  "reads_cic18_or_cic19": false
+}

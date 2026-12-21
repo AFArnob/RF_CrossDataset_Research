@@ -1,0 +1,3 @@
+﻿class,valid_rows_seen_in_cic17,sampled_rows_used
+BENIGN,2273097,200000
+ATTACK,557646,200000

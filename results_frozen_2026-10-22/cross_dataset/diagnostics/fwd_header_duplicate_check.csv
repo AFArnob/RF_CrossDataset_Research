@@ -1,0 +1,9 @@
+﻿file,fwd_header_length_present,fwd_header_length_dot1_present,sample_rows_compared,exact_equal_pct,median_original,median_dot1,status
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,True,True,5000,100.0,64.0,64.0,identical_on_sample
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,True,True,5000,100.0,64.0,64.0,identical_on_sample
+Friday-WorkingHours-Morning.pcap_ISCX.csv,True,True,5000,100.0,64.0,64.0,identical_on_sample
+Monday-WorkingHours.pcap_ISCX.csv,True,True,5000,100.0,72.0,72.0,identical_on_sample
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,True,True,5000,100.0,64.0,64.0,identical_on_sample
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,True,True,5000,100.0,64.0,64.0,identical_on_sample
+Tuesday-WorkingHours.pcap_ISCX.csv,True,True,5000,100.0,96.0,96.0,identical_on_sample
+Wednesday-workingHours.pcap_ISCX.csv,True,True,5000,100.0,112.0,112.0,identical_on_sample

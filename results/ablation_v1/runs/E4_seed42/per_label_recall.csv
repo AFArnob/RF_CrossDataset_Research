@@ -1,0 +1,29 @@
+﻿file,original_label,rows,predicted_attack,share_predicted_attack
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,Benign,762384,203,0.00026627001615983544
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,Bot,286191,0,0.0
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,Benign,446772,7,1.5667946961761255e-05
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-SlowHTTPTest,139890,0,0.0
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-Hulk,461912,1733,0.0037517968790592147
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,Benign,1048009,234,0.00022328052526266473
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -Web,362,0,0.0
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -XSS,151,56,0.3708609271523179
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,SQL Injection,53,0,0.0
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,Benign,7372557,19622,0.0026614917999277592
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,DDoS attacks-LOIC-HTTP,576191,1,1.7355356123229971e-06
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,Benign,238037,102,0.00042850481227708296
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,Infilteration,93063,4,4.2981636095977995e-05
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,Benign,996077,12021,0.012068344113959061
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-GoldenEye,41508,7591,0.18288040859593332
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-Slowloris,10990,8550,0.7779799818016379
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,Benign,1048213,241,0.00022991510313266484
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -Web,249,0,0.0
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -XSS,79,33,0.4177215189873418
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,SQL Injection,34,0,0.0
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,Benign,667626,120,0.00017974135219419256
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,FTP-BruteForce,193360,0,0.0
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,SSH-Bruteforce,187589,0,0.0
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,Benign,360833,4,1.1085460587030565e-05
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,DDOS attack-LOIC-UDP,1730,0,0.0
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,DDOS attack-HOIC,686012,0,0.0
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,Benign,544200,161,0.0002958471150312385
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,Infilteration,68871,11,0.00015971889474524837

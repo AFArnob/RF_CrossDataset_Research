@@ -1,0 +1,8 @@
+﻿file,size_mb,n_columns,label_column,data_rows,blank_label_rows,repeated_header_rows,benign_rows,attack_rows,id_like_columns
+LDAP.csv,871.4,88,Label,2113234,0,0,5124,2108110,Unnamed: 0; Flow ID; Source IP; Source Port; Destination IP; Timestamp; SimillarHTTP; Inbound
+MSSQL.csv,2386.2,88,Label,5775786,0,0,2794,5772992,Unnamed: 0; Flow ID; Source IP; Source Port; Destination IP; Timestamp; SimillarHTTP; Inbound
+NetBIOS.csv,1418.5,88,Label,3455899,0,0,1321,3454578,Unnamed: 0; Flow ID; Source IP; Source Port; Destination IP; Timestamp; SimillarHTTP; Inbound
+Portmap.csv,78.6,88,Label,191694,0,0,4734,186960,Unnamed: 0; Flow ID; Source IP; Source Port; Destination IP; Timestamp; SimillarHTTP; Inbound
+Syn.csv,1877.4,88,Label,4320541,0,0,35790,4284751,Unnamed: 0; Flow ID; Source IP; Source Port; Destination IP; Timestamp; SimillarHTTP; Inbound
+UDP.csv,1792.8,88,Label,3782206,0,0,3134,3779072,Unnamed: 0; Flow ID; Source IP; Source Port; Destination IP; Timestamp; SimillarHTTP; Inbound
+UDPLag.csv,319.8,88,Label,725165,0,0,4068,721097,Unnamed: 0; Flow ID; Source IP; Source Port; Destination IP; Timestamp; SimillarHTTP; Inbound

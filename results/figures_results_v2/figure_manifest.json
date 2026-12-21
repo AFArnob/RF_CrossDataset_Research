@@ -1,0 +1,120 @@
+{
+  "script": "make_results_figures_v2.py",
+  "script_sha256": "D933BF46B019C9209AD4DBD075E46141627C58CE4ED532775722DB5D769C7FA5",
+  "created": "2026-10-30T18:40:55",
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "matplotlib": "3.11.2",
+  "pandas": "3.0.6",
+  "numpy": "2.5.4",
+  "inputs": {
+    "ablation_summary": {
+      "path": "D:\\RF_CrossDataset_Research\\results\\ablation_v1\\ablation_summary_v1.csv",
+      "sha256": "A4D1D16D8184DC525E964D77485CE661FABAE438825FBF5C96695B0C63807B69"
+    },
+    "per_file_long": {
+      "path": "D:\\RF_CrossDataset_Research\\results\\ablation_v1\\ablation_per_file_long_v1.csv",
+      "sha256": "E7CEBC180272DAB6874A4ED380BED1C9D49F341BF01B8AA035EC6CF2FE0E6E7C"
+    },
+    "score_summary": {
+      "path": "D:\\RF_CrossDataset_Research\\results\\ablation_v1\\analysis_v1\\score_shift_summary_posthoc.csv",
+      "sha256": "9FB41C7E51EE3AD2BDA6A3831ED752A998FF7ECFF113FE49226DE870B91A0A7A"
+    },
+    "label_quantiles": {
+      "path": "D:\\RF_CrossDataset_Research\\results\\ablation_v1\\analysis_v1\\score_quantiles_by_label_posthoc.csv",
+      "sha256": "C2E678F0CBBF1195FE449CD1CDB4CCE7750498310A64C73A030862071A8A0F4A"
+    },
+    "cic19_per_label": {
+      "path": "D:\\RF_CrossDataset_Research\\results\\cic_ddos2019_eval_v1\\per_label_metrics.csv",
+      "sha256": "BC63E9DE5CFFAED60B6CCBF2D9C889FC2B33174111B07691DE1178A482F30097"
+    }
+  },
+  "outputs": {
+    "Fig_R2_per_file_missed.pdf": "889795ABF2A292D8B23993247884963D4EA46E885F64EF5B8F5F5A1AD0E29597",
+    "Fig_R2_per_file_missed.png": "F830202983988AD43F3F9CDF885F419C1E44369150A1083FEDB36BD80588CCF9",
+    "Fig_R3_ranking_vs_decision.pdf": "956512C3DB0601DB9B8A597D449097896F12175DFC1E821FEB6D7CCD287F9E8B",
+    "Fig_R3_ranking_vs_decision.png": "3E6206F6E9448F4B2618E71A3CCE25B703AC68761C10CDE546C630F3A1C2B66C",
+    "Fig_R4_score_distributions.pdf": "1AE06260B9F09009BEFAD1296FB84BAC89B209940F13E0F31CADD8FC57D6D4C1",
+    "Fig_R4_score_distributions.png": "B8B34358DA168AE15C8ECC72D450621A3E44C0FBEA0FA1ACC55610CC86B1D4A1",
+    "Fig_R5_ablation.pdf": "C3BDE02165094E9370DB360B09829990A03802154818C478578F1C876ABFC533",
+    "Fig_R5_ablation.png": "5D09B818AC80FA221887BA2C39D02B90C18B1EB3950A635D59CC802005216E29",
+    "data_Fig_R2.csv": "DDDDE9361C724C80D77B8EAA17F08D790999846D242C6CA58D2B65AFC6462AD1",
+    "data_Fig_R3a.csv": "54DF9E22BD1649E34FFC8590D10BC2D3D6381A05677A26AF91AE6BD553741C16",
+    "data_Fig_R3b.csv": "8E63F50D6184541C8F485DDDDE8596FC8CFF622B4EFC1D67A92DABCDCC78F793",
+    "data_Fig_R4.csv": "FB5095FCA245A6DC1879424ECD22E9F279CB6F655557944C4D71D6A6A2FED0CD",
+    "data_Fig_R5.csv": "8EB5F0BB273083E840AB6EEDF1C81E7D91767512168E0BEFCB2B14ACFF493A13"
+  },
+  "checks": [
+    {
+      "check": "Primary confusion matrix E0 seed 42 equals [[13481733, 2975], [2707290, 40945]]",
+      "passed": true
+    },
+    {
+      "check": "R2: per-file rows sum to 16,232,943",
+      "passed": true
+    },
+    {
+      "check": "R2: per-file missed attacks sum to 2,707,290",
+      "passed": true
+    },
+    {
+      "check": "R2: per-file attack rows sum to 2,748,235",
+      "passed": true
+    },
+    {
+      "check": "R2: three seeds per file in score summary",
+      "passed": true
+    },
+    {
+      "check": "R2: every file has a per-file AUC",
+      "passed": true
+    },
+    {
+      "check": "R2 info: files with 3-seed mean AUC >= 0.95 hold 1,570,758 misses (58.0%)",
+      "passed": true
+    },
+    {
+      "check": "R3a: three seeds for every CSE-CIC-IDS2018 label",
+      "passed": true
+    },
+    {
+      "check": "R3a: label rows sum to 2,748,235 ATTACK flows",
+      "passed": true
+    },
+    {
+      "check": "R3b: seven CIC-DDoS2019 attack labels",
+      "passed": true
+    },
+    {
+      "check": "R3b: CIC-DDoS2019 label rows sum to 20,364,525",
+      "passed": true
+    },
+    {
+      "check": "R3b info: 3 of 7 CIC-DDoS2019 labels meet the H2 condition (pre-specified: >= 4)",
+      "passed": true
+    },
+    {
+      "check": "R3a info: 6 labels with AUC >= 0.90 and recall <= 0.10 hold 1,560,672 flows (56.8% of ATTACK)",
+      "passed": true
+    },
+    {
+      "check": "R4: 12 (file, attack label) groups with at least 1,000 flows",
+      "passed": true
+    },
+    {
+      "check": "R5: five variants with three seeds each",
+      "passed": true
+    },
+    {
+      "check": "R5: feature counts 77/61/60/57/56",
+      "passed": true
+    }
+  ],
+  "status": {
+    "Fig_R2": "verified results",
+    "Fig_R3a": "post-hoc, descriptive",
+    "Fig_R3b": "pre-specified",
+    "Fig_R4": "post-hoc, descriptive",
+    "Fig_R5": "exploratory, pre-specified plan"
+  }
+}

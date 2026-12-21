@@ -1,0 +1,78 @@
+﻿feature,used,reason
+Destination Port,False,dropped (E2): planned ablation group
+Flow Duration,True,kept
+Total Fwd Packets,True,kept
+Total Backward Packets,True,kept
+Total Length of Fwd Packets,True,kept
+Total Length of Bwd Packets,True,kept
+Fwd Packet Length Max,True,kept
+Fwd Packet Length Min,True,kept
+Fwd Packet Length Mean,True,kept
+Fwd Packet Length Std,True,kept
+Bwd Packet Length Max,True,kept
+Bwd Packet Length Min,True,kept
+Bwd Packet Length Mean,True,kept
+Bwd Packet Length Std,True,kept
+Flow Bytes/s,True,kept
+Flow Packets/s,True,kept
+Flow IAT Mean,True,kept
+Flow IAT Std,True,kept
+Flow IAT Max,True,kept
+Flow IAT Min,True,kept
+Fwd IAT Total,True,kept
+Fwd IAT Mean,True,kept
+Fwd IAT Std,True,kept
+Fwd IAT Max,True,kept
+Fwd IAT Min,True,kept
+Bwd IAT Total,True,kept
+Bwd IAT Mean,True,kept
+Bwd IAT Std,True,kept
+Bwd IAT Max,True,kept
+Bwd IAT Min,True,kept
+Fwd PSH Flags,True,kept
+Bwd PSH Flags,False,dropped (E1): constant in CIC17 training sample
+Fwd URG Flags,True,kept
+Bwd URG Flags,False,dropped (E1): constant in CIC17 training sample
+Fwd Header Length,True,kept
+Bwd Header Length,True,kept
+Fwd Packets/s,True,kept
+Bwd Packets/s,True,kept
+Min Packet Length,True,kept
+Max Packet Length,True,kept
+Packet Length Mean,True,kept
+Packet Length Std,True,kept
+Packet Length Variance,True,kept
+FIN Flag Count,True,kept
+SYN Flag Count,False,dropped (E1): exact duplicate of earlier feature 'Fwd PSH Flags' in CIC17 training sample
+RST Flag Count,True,kept
+PSH Flag Count,True,kept
+ACK Flag Count,True,kept
+URG Flag Count,True,kept
+CWE Flag Count,False,dropped (E1): exact duplicate of earlier feature 'Fwd URG Flags' in CIC17 training sample
+ECE Flag Count,False,dropped (E1): exact duplicate of earlier feature 'RST Flag Count' in CIC17 training sample
+Down/Up Ratio,True,kept
+Average Packet Size,True,kept
+Avg Fwd Segment Size,False,dropped (E1): exact duplicate of earlier feature 'Fwd Packet Length Mean' in CIC17 training sample
+Avg Bwd Segment Size,False,dropped (E1): exact duplicate of earlier feature 'Bwd Packet Length Mean' in CIC17 training sample
+Fwd Avg Bytes/Bulk,False,dropped (E1): constant in CIC17 training sample
+Fwd Avg Packets/Bulk,False,dropped (E1): constant in CIC17 training sample
+Fwd Avg Bulk Rate,False,dropped (E1): constant in CIC17 training sample
+Bwd Avg Bytes/Bulk,False,dropped (E1): constant in CIC17 training sample
+Bwd Avg Packets/Bulk,False,dropped (E1): constant in CIC17 training sample
+Bwd Avg Bulk Rate,False,dropped (E1): constant in CIC17 training sample
+Subflow Fwd Packets,False,dropped (E1): exact duplicate of earlier feature 'Total Fwd Packets' in CIC17 training sample
+Subflow Fwd Bytes,False,dropped (E1): exact duplicate of earlier feature 'Total Length of Fwd Packets' in CIC17 training sample
+Subflow Bwd Packets,False,dropped (E1): exact duplicate of earlier feature 'Total Backward Packets' in CIC17 training sample
+Subflow Bwd Bytes,True,kept
+Init_Win_bytes_forward,True,kept
+Init_Win_bytes_backward,True,kept
+act_data_pkt_fwd,True,kept
+min_seg_size_forward,True,kept
+Active Mean,True,kept
+Active Std,True,kept
+Active Max,True,kept
+Active Min,True,kept
+Idle Mean,True,kept
+Idle Std,True,kept
+Idle Max,True,kept
+Idle Min,True,kept

@@ -1,0 +1,5 @@
+﻿dataset,class,sample_rows
+CIC-IDS2017_train_sample,ATTACK,2878
+CIC-IDS2017_train_sample,BENIGN,12622
+CSE-CIC-IDS2018_test_sample,ATTACK,14417
+CSE-CIC-IDS2018_test_sample,BENIGN,69583

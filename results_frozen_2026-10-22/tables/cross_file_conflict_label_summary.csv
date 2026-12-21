@@ -1,0 +1,5 @@
+labels,group_count
+"PortScan,BENIGN",564
+"BENIGN,DoS Hulk",96
+"DDoS,BENIGN",3
+"BENIGN,DoS slowloris",1

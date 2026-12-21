@@ -1,0 +1,11 @@
+file,feature_count_excluding_label,columns_not_in_all_files,columns_missing_from_this_file
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,79,,dst ip | flow id | src ip | src port
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,79,,dst ip | flow id | src ip | src port
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,79,,dst ip | flow id | src ip | src port
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,83,Dst IP | Flow ID | Src IP | Src Port,
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,79,,dst ip | flow id | src ip | src port
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,79,,dst ip | flow id | src ip | src port
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,79,,dst ip | flow id | src ip | src port
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,79,,dst ip | flow id | src ip | src port
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,79,,dst ip | flow id | src ip | src port
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,79,,dst ip | flow id | src ip | src port

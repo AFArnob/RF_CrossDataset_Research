@@ -1,0 +1,18 @@
+data/: মূল dataset ও CSV files।
+notebooks/: data exploration ও প্রাথমিক experiment।
+src/: পুনরায় চালানো যায় এমন Python scripts।
+results/: metrics, confusion matrices এবং graphs।
+paper/: literature review, methodology ও manuscript।
+2. What does this mean?
+- Macro-F1 = 0.9983: The model performs extremely well across both binary classes.
+- MCC = 0.9966: Its predictions have very strong agreement with the actual labels.
+- 302 false positives: Benign traffic was incorrectly classified as an attack.
+- 312 false negatives: Attack traffic was incorrectly classified as benign.
+These are excellent preliminary results. However, they do not yet demonstrate that your model generalizes to unseen network datasets.
+3. The critical research issue
+Your current experiment randomly split the combined CIC-IDS2017 records into training and test sets. Both sets may contain highly similar traffic records, including duplicates or records from the same capture periods.
+
+This can make performance look better than it would on genuinely unseen traffic. Your earlier data audit also found conflicting labels for some identical feature vectors.
+
+So, do not treat the 99.89% accuracy as your final research finding.
+

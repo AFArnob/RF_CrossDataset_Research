@@ -1,0 +1,22 @@
+# Manuscript & paper drafts
+Manuscript/
+paper/
+*.docx
+
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw datasets
+data/
+data for research/
+
+# Large cached arrays, samples, and temp databases
+*.npy
+*.npz
+*.sqlite
+*.sqlite3
+*.pkl
+*.joblib

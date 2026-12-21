@@ -1,0 +1,2 @@
+experiment,train_rows,test_rows,features,macro_f1,mcc
+CIC_IDS2017_train_non_friday_test_friday_ddos_portscan,2318531,512212,77,0.38587627441135375,0.1764244181299426
