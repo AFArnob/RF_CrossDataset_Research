@@ -1,7 +1,8 @@
-# Manuscript & paper drafts
+# Manuscript, paper drafts & scratch notes
 Manuscript/
 paper/
 *.docx
+whatdo.txt
 
 # Virtual environment & Python cache
 .venv/
