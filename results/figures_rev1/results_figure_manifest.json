@@ -1,0 +1,81 @@
+{
+  "script": "make_results_figures_rev1.py",
+  "script_sha256": "AE43C2E9F25F5002EF424800E85EC702390C22CC06039294778F2CB12241B2B4",
+  "created": "2026-12-22T20:40:47",
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "matplotlib": "3.11.2",
+  "pandas": "3.0.6",
+  "numpy": "2.5.4",
+  "inputs": {
+    "ablation_summary": {
+      "path": "D:\\RF_CrossDataset_Research\\results\\ablation_v1\\ablation_summary_v1.csv",
+      "sha256": "A4D1D16D8184DC525E964D77485CE661FABAE438825FBF5C96695B0C63807B69"
+    },
+    "label_quantiles": {
+      "path": "D:\\RF_CrossDataset_Research\\results\\ablation_v1\\analysis_v1\\score_quantiles_by_label_posthoc.csv",
+      "sha256": "C2E678F0CBBF1195FE449CD1CDB4CCE7750498310A64C73A030862071A8A0F4A"
+    },
+    "cic19_per_label": {
+      "path": "D:\\RF_CrossDataset_Research\\results\\cic_ddos2019_eval_v1\\per_label_metrics.csv",
+      "sha256": "BC63E9DE5CFFAED60B6CCBF2D9C889FC2B33174111B07691DE1178A482F30097"
+    }
+  },
+  "outputs": {
+    "Fig_R3_ranking_vs_decision_v2.pdf": "BD62D47624875C0FC74ED4EA3E3A2FCC34731F3A35D84C28DFED6842748F598B",
+    "Fig_R3_ranking_vs_decision_v2.png": "BE89F55C8B607D1F5F3FAD263BBAF5FA26C05DFFE847C69C7644B063D69B041C",
+    "Fig_R5_ablation_v2.pdf": "8D3F023C2796296DA1B775D47F9443CBDF2C38F67387EBE42A9BCFD93C2F329B",
+    "Fig_R5_ablation_v2.png": "BE3FB64F942061E1E33DF83081170318EE86847CCBE722656D281E17519CCE73",
+    "data_Fig_R3a.csv": "54DF9E22BD1649E34FFC8590D10BC2D3D6381A05677A26AF91AE6BD553741C16",
+    "data_Fig_R3b.csv": "8E63F50D6184541C8F485DDDDE8596FC8CFF622B4EFC1D67A92DABCDCC78F793",
+    "data_Fig_R5.csv": "8EB5F0BB273083E840AB6EEDF1C81E7D91767512168E0BEFCB2B14ACFF493A13"
+  },
+  "checks": [
+    {
+      "check": "Primary confusion matrix E0 seed 42 equals [[13481733, 2975], [2707290, 40945]]",
+      "passed": true
+    },
+    {
+      "check": "R3a: three seeds for every CSE-CIC-IDS2018 label",
+      "passed": true
+    },
+    {
+      "check": "R3a: label rows sum to 2,748,235 ATTACK flows",
+      "passed": true
+    },
+    {
+      "check": "R3b: seven CIC-DDoS2019 attack labels",
+      "passed": true
+    },
+    {
+      "check": "R3b: CIC-DDoS2019 label rows sum to 20,364,525",
+      "passed": true
+    },
+    {
+      "check": "R3b info: 3 of 7 CIC-DDoS2019 labels meet the H2 condition (pre-specified: >= 4)",
+      "passed": true
+    },
+    {
+      "check": "R3a info: 6 labels with AUC >= 0.90 and recall <= 0.10 hold 1,560,672 flows (56.8% of ATTACK)",
+      "passed": true
+    },
+    {
+      "check": "R5: five variants with three seeds each",
+      "passed": true
+    },
+    {
+      "check": "R5: feature counts 77/61/60/57/56",
+      "passed": true
+    },
+    {
+      "check": "R5: roc_auc column present in ablation_summary_v1.csv",
+      "passed": true
+    }
+  ],
+  "status": {
+    "Fig_R3a_v2": "post-hoc, descriptive",
+    "Fig_R3b_v2": "pre-specified (this study)",
+    "Fig_R5_v2": "exploratory, pre-specified plan"
+  },
+  "note": "Round 1 revision figures. Original make_results_figures_v2.py unchanged."
+}
